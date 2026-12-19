@@ -25,7 +25,7 @@ jobs:
           fetch-depth: 0
           persist-credentials: false
 
-      - uses: commit-check/commit-check-action@e2c84788bce53cc2a2cc758ef23f023c8b4a3ba4 # v2.27.0
+      - uses: commit-check/commit-check-action@15adc23891163b25e861e05966fdbe20366a3067 # v2.28.0
         with:
           pr-title: true
         env:
