@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.1.4](https://github.com/ruzickap/action-my-broken-link-checker/compare/v3.1.3...v3.1.4) (2026-12-23)
+
+
+### Bug Fixes
+
+* **deps:** update dependency raviqqe/muffet to v2.11.13 ([#216](https://github.com/ruzickap/action-my-broken-link-checker/issues/216)) ([768005b](https://github.com/ruzickap/action-my-broken-link-checker/commit/768005b3778844097020a36519a1a7aaa7e6f7fb))
+
 ## [3.1.3](https://github.com/ruzickap/action-my-broken-link-checker/compare/v3.1.2...v3.1.3) (2026-12-16)
 
 
