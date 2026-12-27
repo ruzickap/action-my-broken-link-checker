@@ -3,7 +3,7 @@
 set -Eeuo pipefail
 
 # renovate: datasource=github-tags depName=raviqqe/muffet
-export MUFFET_VERSION="2.11.14"
+export MUFFET_VERSION="2.11.15"
 # renovate: datasource=github-tags depName=caddyserver/caddy
 export CADDY_VERSION="2.11.9"
 
